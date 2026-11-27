@@ -1,0 +1,5 @@
+account_id,account_type,holder_name,balance
+100,SavingsAccount,Customer 100,54754.00
+200,SavingsAccount,Customer 200,444444.00
+1111,SavingsAccount,Customer 1111,1112222111.00
+4444,SavingsAccount,Customer 4444,666666.00

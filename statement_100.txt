@@ -1,0 +1,21 @@
+====================================================
+               STATE BANK OF INDIA                  
+           ACCOUNT STATEMENT / PASSBOOK             
+====================================================
+Branch       : Student Branch, New Delhi
+IFSC Code    : SBIN0001234
+Account No   : 100
+Holder Name  : Aarav Sharma
+Account Type : SavingsAccount
+Email        : aarav.sharma@sbi.co.in
+Mobile       : 9876543210
+Current Bal  : Rs. 54854.00
+----------------------------------------------------
+RECENT TRANSACTIONS:
+TXN ID   | TYPE           | AMOUNT (INR)   | TIMESTAMP
+----------------------------------------------------
+1        | DEPOSIT        | Rs. 55555.00   | 2026-09-25 16:35:03
+2        | WITHDRAW       | Rs. 1000.00    | 2026-09-25 16:35:03
+6        | TRANSFER_IN    | Rs. 300.00     | 2026-09-25 16:35:03
+====================================================
+Thank you for banking with State Bank of India.
